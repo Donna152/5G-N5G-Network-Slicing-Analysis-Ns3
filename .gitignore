@@ -1,0 +1,5 @@
+# Ignore all loose, heavy simulation data files inside traces
+traces/*
+
+# DO NOT ignore our compressed zip archive inside traces
+!traces/5g_raw_logs.zip

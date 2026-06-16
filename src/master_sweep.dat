@@ -1,0 +1,11 @@
+# 5G NR Parameter Sweep: System-Wide Performance Metrics
+# Columns:
+# 1: Total_Offered_Load(Mbps) 
+# 2: Mean_System_Throughput(Mbps) 
+# 3: Mean_System_Delay(ms)
+# -----------------------------------------------------------
+22.528000       22.510933                    0.612697       
+56.320000       56.267093                    0.561067       
+112.640000      112.465920                   0.588506       
+225.280000      210.269867                   11.737098      
+450.560000      230.741333                   81.239785      
